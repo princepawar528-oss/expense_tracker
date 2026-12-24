@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Totals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>Expense Tracker</strong>
+    <nav><a href="index.html">Home</a> <a href="add.html">Add</a> <a href="delete.html">Delete</a></nav>
+  </header>
+
+  <main>
+    <h1>Totals</h1>
+    <p>Everything added: ₹<span id="added-total">0</span></p>
+    <p>Deleted: ₹<span id="deleted-total">0</span></p>
+    <h2>Current total: ₹<span id="current-total">0</span></h2>
+
+    <h2>Current expenses</h2>
+    <ul id="current-list"></ul>
+
+    <h2>Deleted expenses</h2>
+    <ul id="deleted-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
