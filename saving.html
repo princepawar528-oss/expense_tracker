@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saving schemes 2027</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    details { padding: 16px 0; border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; font-weight: 600; }
+    .days { display: grid; grid-template-columns: repeat(auto-fill, minmax(60px, 1fr)); gap: 6px; }
+    .days button { background: white; color: var(--text); padding: 8px 0; }
+    .days button.done { background: var(--accent); color: white; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Expense Tracker</strong>
+    <nav><a href="index.html">Home</a></nav>
+  </header>
+
+  <main>
+    <h1>Saving schemes for 2027</h1>
+    <p>Pick a scheme, open it and tap each amount you save. Tap again to undo.</p>
+    <div id="schemes"></div>
+  </main>
+
+  <script src="saving.js"></script>
+</body>
+</html>
